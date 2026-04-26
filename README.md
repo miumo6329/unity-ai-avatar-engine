@@ -35,7 +35,7 @@ Unity Package Manager（UPM）で導入します。
 アバタープロジェクト側の `MonoBehaviour` から初期化して利用します。
 
 ```csharp
-public class FooAvatarBoot : MonoBehaviour
+public class AvatarEngineBoot : MonoBehaviour
 {
     [SerializeField] AvatarEngineConfig config;
 

@@ -42,8 +42,8 @@ graph TD
     end
     subgraph scene["Unityシーン"]
       AvatarScene["3Dモデル・シーン"]
-      FooExpressionHandler["FooExpressionHandler.cs"]
-      FooAnimationHandler["FooAnimationHandler.cs"]
+      ExpressionHandler["ExpressionHandler.cs"]
+      AnimationHandler["AnimationHandler.cs"]
     end
   end
 
@@ -63,7 +63,7 @@ graph TD
 
 ```csharp
 // アバター側での利用イメージ
-public class FooAvatarBoot : MonoBehaviour
+public class AvatarEngineBoot : MonoBehaviour
 {
     [SerializeField] AvatarEngineConfig config;
 
